@@ -1,0 +1,27 @@
+id: e2a38104-f6af-4dc1-a49c-daa3e55f8f72
+type: person
+description: Person that use the system
+name: Person
+interactions:
+- type: software-system
+  targetId: 0b53678c-6d96-4352-acf0-70a19c2ca6cb
+  level: context
+annotations:
+- namespace: c4modeler
+  name: position
+  value:
+    context:
+      x: 90.5
+      y: 56
+    container:
+      x: 916.5
+      y: 80.5
+    component:
+      x: 419.5
+      y: 80.5
+    094d0546-ef6d-46d5-afde-c7d753125936:
+      x: 90.5
+      y: 58.5
+    0b53678c-6d96-4352-acf0-70a19c2ca6cb:
+      x: 659
+      y: 125.5
